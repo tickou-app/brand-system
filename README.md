@@ -54,7 +54,7 @@ SVG and PNG.
 
 ## Where the drawing comes from
 
-The symbol, the grid, the colors, the clear space and the minimum sizes come from the brand construction sheet ("Tickou: construção da marca", rev. 01, December 2026). The symbol is drawn with its exact vertices.
+The symbol, the grid, the colors, the clear space and the minimum sizes come from the brand construction sheet ("Tickou: construção da marca", rev. 01, December 2026). The symbol follows the sheet's grid exactly: in the December 2026 revision every vertex was moved onto it. In the sheet's first drawing, the inner corner of the check (`J`) sat 14 px off the grid and the others up to 4.2 px.
 
 The wordmark was fitted from the published logo at 2283 px wide, with clean curves and sharp corners. It has the same size and position as the one in the sheet.
 
@@ -69,8 +69,10 @@ The symbol fits a grid of four columns by five rows, in px of the master file (4
 | `a` | 114.75 | Grid column, a quarter of the width |
 | `b` | 82.2 | Grid row, a fifth of the height |
 | `a ÷ b` | 1.396 ≈ √2 | Isometric proportion, diagonals at 35.26° |
-| `J` | 127 ; 157.5 | The only vertex off the grid: the inner corner of the check |
-| `AJ` | 30° | The short arm of the check |
+| `J` | 1a ; 2b | The inner corner of the check |
+| `AJ : JD` | 1 : 2 | The arms of the check: the short one spans one column, the long one spans two |
+
+All eleven vertices sit on the grid. In the color files, the back faces continue under the front ones, so no hairline shows between them at any size.
 
 In the lockup, the symbol and the name share the grid: the space between them is about `1a`, and the tip of the heart rests on the baseline of the letters.
 
